@@ -1,0 +1,29 @@
+{
+  "name": "why-skill",
+  "version": "0.1.0",
+  "description": "Explain why Claude Code or Codex cannot find an installed agent skill",
+  "type": "module",
+  "bin": {
+    "why-skill": "bin/why-skill.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Raybeta1/why-skill.git"
+  },
+  "dependencies": {
+    "smol-toml": "^1.6.0",
+    "yaml": "^2.8.2"
+  }
+}
